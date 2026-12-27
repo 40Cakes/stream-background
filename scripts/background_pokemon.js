@@ -3,7 +3,7 @@ pokemon = [{
 }, {
     "abra": ["abra"]
 }, {
-    "absol": ["absol", "absol-mega"]
+    "absol": ["absol", "absol-mega", "absol-megaz"]
 }, {
     "accelgor": ["accelgor"]
 }, {
@@ -107,7 +107,7 @@ pokemon = [{
 }, {
     "bastiodon": ["bastiodon"]
 }, {
-    "baxcalibur": ["baxcalibur"]
+    "baxcalibur": ["baxcalibur", "baxcalibur-mega"]
 }, {
     "bayleef": ["bayleef"]
 }, {
@@ -264,7 +264,7 @@ pokemon = [{
     "chewtle": ["chewtle"]
 }, {
     "chien-pao": ["chienpao"]
-},{
+}, {
     "chikorita": ["chikorita"]
 }, {
     "chimchar": ["chimchar"]
@@ -276,7 +276,7 @@ pokemon = [{
     "chingling": ["chingling"]
 }, {
     "chi-yu": ["chiyu"]
-},{
+}, {
     "cinccino": ["cinccino"]
 }, {
     "cinderace": ["cinderace", "cinderace-gigantamax"]
@@ -373,7 +373,7 @@ pokemon = [{
 }, {
     "dachsbun": ["dachsbun"]
 }, {
-    "darkrai": ["darkrai"]
+    "darkrai": ["darkrai", "darkrai-mega"]
 }, {
     "darmanitan": ["darmanitan", "darmanitan-galar-zen", "darmanitan-galar", "darmanitan-zen"]
 }, {
@@ -405,7 +405,7 @@ pokemon = [{
 }, {
     "dhelmise": ["dhelmise"]
 }, {
-    "dialga": ["dialga"]
+    "dialga": ["dialga", "dialga-origin"]
 }, {
     "diancie": ["diancie", "diancie-mega"]
 }, {
@@ -564,7 +564,7 @@ pokemon = [{
     "ferrothorn": ["ferrothorn"]
 }, {
     "fezandipiti": ["fezandipiti"]
-},{
+}, {
     "fidough": ["fidough"]
 }, {
     "finizen": ["finizen"]
@@ -633,7 +633,7 @@ pokemon = [{
 }, {
     "garbodor": ["garbodor", "garbodor-gigantamax"]
 }, {
-    "garchomp": ["garchomp", "garchomp-mega"]
+    "garchomp": ["garchomp", "garchomp-mega", "garchomp-megaz"]
 }, {
     "gardevoir": ["gardevoir", "gardevoir-mega"]
 }, {
@@ -691,7 +691,7 @@ pokemon = [{
 }, {
     "golett": ["golett"]
 }, {
-    "golisopod": ["golisopod"]
+    "golisopod": ["golisopod", "golisopod-mega"]
 }, {
     "golurk": ["golurk", "golurk-mega"]
 }, {
@@ -777,7 +777,7 @@ pokemon = [{
 }, {
     "heatmor": ["heatmor"]
 }, {
-    "heatran": ["heatran"]
+    "heatran": ["heatran", "heatran-mega"]
 }, {
     "heliolisk": ["heliolisk"]
 }, {
@@ -840,6 +840,26 @@ pokemon = [{
     "inkay": ["inkay"]
 }, {
     "inteleon": ["inteleon", "inteleon-gigantamax"]
+}, {
+    "ironboulder": ["ironboulder"]
+}, {
+    "ironbundle": ["ironbundle"]
+}, {
+    "ironcrown": ["ironcrown"]
+}, {
+    "ironhands": ["ironhands"]
+}, {
+    "ironjugulis": ["ironjugulis"]
+}, {
+    "ironleaves": ["ironleaves"]
+}, {
+    "ironmoth": ["ironmoth"]
+}, {
+    "ironthorns": ["ironthorns"]
+}, {
+    "irontreads": ["irontreads"]
+}, {
+    "ironvaliant": ["ironvaliant"]
 }, {
     "ivysaur": ["ivysaur"]
 }, {
@@ -981,7 +1001,7 @@ pokemon = [{
 }, {
     "loudred": ["loudred"]
 }, {
-    "lucario": ["lucario", "lucario-mega"]
+    "lucario": ["lucario", "lucario-mega", "lucario-megaz"]
 }, {
     "ludicolo": ["ludicolo", "ludicolo-f"]
 }, {
@@ -1015,7 +1035,7 @@ pokemon = [{
 }, {
     "magcargo": ["magcargo"]
 }, {
-    "magearna": ["magearna", "magearna-original"]
+    "magearna": ["magearna", "magearna-original", "magearna-mega", "magearna-original-mega"]
 }, {
     "magikarp": ["magikarp", "magikarp-f"]
 }, {
@@ -1121,6 +1141,8 @@ pokemon = [{
 }, {
     "minun": ["minun"]
 }, {
+    "miraidon": ["miraidon"]
+}, {
     "misdreavus": ["misdreavus"]
 }, {
     "mismagius": ["mismagius"]
@@ -1152,7 +1174,7 @@ pokemon = [{
     "munchlax": ["munchlax"]
 }, {
     "munkidori": ["munkidori"]
-},{
+}, {
     "munna": ["munna"]
 }, {
     "murkrow": ["murkrow", "murkrow-f"]
@@ -1211,10 +1233,12 @@ pokemon = [{
 }, {
     "oddish": ["oddish"]
 }, {
+    "ogerpon": ["ogerpon", "ogerpon-cornerstone", "ogerpon-hearthflame", "ogerpon-wellspring"]
+}, {
     "oinkologne": ["oinkologne", "oinkologne-f"]
 }, {
     "okidogi": ["okidogi"]
-},{
+}, {
     "omanyte": ["omanyte"]
 }, {
     "omastar": ["omastar"]
@@ -1237,7 +1261,7 @@ pokemon = [{
 }, {
     "palafin": ["palafin", "palafin-hero"]
 }, {
-    "palkia": ["palkia"]
+    "palkia": ["palkia", "palkia-origin"]
 }, {
     "palossand": ["palossand"]
 }, {
@@ -1268,6 +1292,8 @@ pokemon = [{
     "pawmot": ["pawmot"]
 }, {
     "pawniard": ["pawniard"]
+}, {
+    "pecharunt": ["pecharunt"]
 }, {
     "pelipper": ["pelipper"]
 }, {
@@ -1747,7 +1773,7 @@ pokemon = [{
 }, {
     "tarountula": ["tarountula"]
 }, {
-    "tatsugiri": ["tatsugiri", "tatsugiri-droopy", "tatsugiri-stretchy"]
+    "tatsugiri": ["tatsugiri", "tatsugiri-droopy", "tatsugiri-stretchy", "tatsugiri-curly-mega", "tatsugiri-droopy-mega", "tatsugiri-stretchy-mega"]
 }, {
     "tauros": ["tauros", "tauros-paldeaaqua", "tauros-paldeablaze", "tauros-paldeacombat"]
 }, {
@@ -1758,6 +1784,8 @@ pokemon = [{
     "tentacruel": ["tentacruel"]
 }, {
     "tepig": ["tepig"]
+}, {
+    "terapagos": ["terapagos", "terapagos-stellar", "terapagos-terastal"]
 }, {
     "terrakion": ["terrakion"]
 }, {
@@ -1772,7 +1800,7 @@ pokemon = [{
     "timburr": ["timburr"]
 }, {
     "ting-lu": ["tinglu"]
-},{
+}, {
     "tinkatink": ["tinkatink"]
 }, {
     "tinkaton": ["tinkaton"]
@@ -1958,7 +1986,7 @@ pokemon = [{
     "wobbuffet": ["wobbuffet", "wobbuffet-f"]
 }, {
     "wo-chien": ["wochien"]
-},{
+}, {
     "woobat": ["woobat"]
 }, {
     "wooloo": ["wooloo"]
@@ -2007,7 +2035,7 @@ pokemon = [{
 }, {
     "zekrom": ["zekrom"]
 }, {
-    "zeraora": ["zeraora", "zeraora-stand"]
+    "zeraora": ["zeraora", "zeraora-mega"]
 }, {
     "zigzagoon": ["zigzagoon", "zigzagoon-galar"]
 }, {
@@ -2019,7 +2047,7 @@ pokemon = [{
 }, {
     "zweilous": ["zweilous"]
 }, {
-    "zygarde": ["zygarde", "zygarde-10", "zygarde-complete"]
+    "zygarde": ["zygarde", "zygarde-10", "zygarde-complete", "zygarde-mega"]
 }]
 
 fakemon = [{
@@ -4895,6 +4923,7 @@ floating_pokemon = [
     "cryogonal",
     "cutiefly",
     "darkrai",
+    "darkrai-mega",
     "delphox-mega",
     "dhelmise",
     "diancie",
@@ -4950,6 +4979,7 @@ floating_pokemon = [
     "froslass",
     "froslass-mega",
     "frosmoth",
+    "garchomp-megaz",
     "gastly",
     "giratina-origin",
     "glalie",
@@ -4973,6 +5003,8 @@ floating_pokemon = [
     "hoopa-unbound",
     "hoppip",
     "hydreigon",
+    "ironjugulis",
+    "ironmoth",
     "jellicent",
     "jellicent-f",
     "jirachi",
@@ -5019,6 +5051,7 @@ floating_pokemon = [
     "minior-red",
     "minior-violet",
     "minior-yellow",
+    "miraidon",
     "misdreavus",
     "mismagius",
     "moltres",
@@ -5038,6 +5071,7 @@ floating_pokemon = [
     "noivern",
     "orbeetle",
     "pajantom",
+    "pecharunt",
     "pelipper",
     "phantump",
     "phione",
@@ -5106,6 +5140,7 @@ floating_pokemon = [
     "tapufini",
     "tapukoko",
     "tapulele",
+    "terapagos-stellar",
     "thundurus",
     "thundurus-therian",
     "togekiss",
