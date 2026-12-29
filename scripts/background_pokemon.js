@@ -1775,7 +1775,7 @@ pokemon = [{
 }, {
     "tatsugiri": ["tatsugiri", "tatsugiri-droopy", "tatsugiri-stretchy", "tatsugiri-curly-mega", "tatsugiri-droopy-mega", "tatsugiri-stretchy-mega"]
 }, {
-    "tauros": ["tauros", "tauros-paldeaaqua", "tauros-paldeablaze", "tauros-paldeacombat"]
+    "tauros": ["tauros", "tauros-paldea-aqua", "tauros-paldea-blaze", "tauros-paldea-combat"]
 }, {
     "teddiursa": ["teddiursa"]
 }, {
@@ -5126,6 +5126,7 @@ floating_pokemon = [
     "squawkabilly-white",
     "squawkabilly-yellow",
     "staraptor",
+    "staraptor-mega",
     "staravia",
     "staravia-f",
     "starmie",
